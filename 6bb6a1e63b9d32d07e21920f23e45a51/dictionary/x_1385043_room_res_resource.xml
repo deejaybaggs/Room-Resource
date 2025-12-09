@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="8f492d2e3b9d32d07e21920f23e45a0f" label="Resource Catalog" max_length="40" name="x_1385043_room_res_resource" type="collection">
+        <element label="Capacity" max_length="40" name="capacity" type="integer"/>
+        <element choice="1" label="Resource Type" mandatory="true" max_length="40" name="resource_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Conference Room" sequence="0" value="conference_room"/>
+                <element inactive_on_update="false" label="Other" sequence="4" value="other"/>
+                <element inactive_on_update="false" label="Equipment" sequence="1" value="equipment"/>
+                <element inactive_on_update="false" label="Lab" sequence="2" value="lab"/>
+                <element inactive_on_update="false" label="Shared Space" sequence="3" value="shared_space"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Resource Name" mandatory="true" max_length="150" name="resource_name" type="string"/>
+        <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Notes" max_length="500" name="notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Location" max_length="150" name="location" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="97492d2e3b9d32d07e21920f23e45a81" extends="task" label="Resource Bookings" max_length="40" name="x_1385043_room_res_booking" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="End Time" mandatory="true" max_length="40" name="end_time" type="glide_date_time"/>
+        <element choice="1" default="requested" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cancelled" sequence="3" value="cancelled"/>
+                <element inactive_on_update="false" label="Requested" sequence="0" value="requested"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Start Time" mandatory="true" max_length="40" name="start_time" type="glide_date_time"/>
+        <element attributes="encode_utf8=false" label="Resource" mandatory="true" max_length="32" name="resource" reference="x_1385043_room_res_resource" type="reference"/>
+        <element attributes="encode_utf8=false" label="Booked By" mandatory="true" max_length="32" name="booked_by" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Purpose" max_length="500" name="purpose" type="string"/>
+    </element>
+</database>

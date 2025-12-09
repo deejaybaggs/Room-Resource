@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[import { gs } from '@servicenow/glide'
+
+// Function to auto-populate booking information
+export function autoPopulateBooking(current) {
+    // Set booked_by to current user if not already set
+    if (!current.getValue('booked_by')) {
+        current.setValue('booked_by', gs.getUserID());
+    }
+    
+    // Generate meaningful short description if not provided
+    if (!current.getValue('short_description')) {
+        const resourceName = current.resource.getDisplayValue();
+        const purpose = current.getValue('purpose') || 'Meeting';
+        const userName = current.booked_by.getDisplayValue() || gs.getUserDisplayName();
+        
+        current.setValue('short_description', `${resourceName} booking by ${userName} - ${purpose}`);
+    }
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1385043_room_res/x-1385043-room-resourc/1.0.0/src/server/auto-populate-booking.js</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-21 22:24:34</sys_created_on>
+        <sys_id>fbae60d406a04e7ea4c562ab51da5d2e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1385043_room_res/x-1385043-room-resourc/1.0.0/src/server/auto-populate-booking.js</sys_name>
+        <sys_package display_value="Room Resourc" source="x_1385043_room_res">6bb6a1e63b9d32d07e21920f23e45a51</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Room Resourc">6bb6a1e63b9d32d07e21920f23e45a51</sys_scope>
+        <sys_update_name>sys_module_fbae60d406a04e7ea4c562ab51da5d2e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-21 22:24:34</sys_updated_on>
+    </sys_module>
+</record_update>

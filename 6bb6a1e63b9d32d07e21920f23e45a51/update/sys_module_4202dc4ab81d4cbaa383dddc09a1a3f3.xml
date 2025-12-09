@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:b3edf612-8e95-4edd-beea-764fdc9921e0",
+  "metadata": {
+    "timestamp": "2025-11-21T22:23:10.566Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.0.2",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-1385043-room-resourc",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-1385043-room-resourc@1.0.0?sys_scope_id=6bb6a1e63b9d32d07e21920f23e45a51",
+      "description": "[BUILD AGENT GENERATED]:  An easy system for employees to book conference rooms, equipment, and other shared resources while preventing double-booking.",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-1385043-room-resourc@1.0.0?sys_scope_id=6bb6a1e63b9d32d07e21920f23e45a51"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-1385043-room-resourc@1.0.0?sys_scope_id=6bb6a1e63b9d32d07e21920f23e45a51"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1385043_room_res/x-1385043-room-resourc/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-21 22:24:34</sys_created_on>
+        <sys_id>4202dc4ab81d4cbaa383dddc09a1a3f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1385043_room_res/x-1385043-room-resourc/1.0.0/bom.json</sys_name>
+        <sys_package display_value="Room Resourc" source="x_1385043_room_res">6bb6a1e63b9d32d07e21920f23e45a51</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Room Resourc">6bb6a1e63b9d32d07e21920f23e45a51</sys_scope>
+        <sys_update_name>sys_module_4202dc4ab81d4cbaa383dddc09a1a3f3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-21 22:24:34</sys_updated_on>
+    </sys_module>
+</record_update>
